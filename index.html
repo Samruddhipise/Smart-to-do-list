@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced To-Do App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>✔ To-Do List</h1>
+  <p class="subtitle">Smart tasks with alerts & timestamps</p>
+
+  <div class="add-card">
+    <input type="text" id="task-input" placeholder="Enter task...">
+    <input type="datetime-local" id="due-input">
+
+    <select id="alert-select">
+      <option value="">No alert</option>
+      <option value="5">5 min before</option>
+      <option value="10">10 min before</option>
+      <option value="30">30 min before</option>
+      <option value="60">1 hour before</option>
+    </select>
+
+    <button onclick="addTask()">+ Add Task</button>
+  </div>
+
+  <div class="filters">
+    <button onclick="setFilter('all', this)" class="active">All</button>
+    <button onclick="setFilter('pending', this)">Pending</button>
+    <button onclick="setFilter('done', this)">Done</button>
+    <button onclick="setFilter('overdue', this)">Overdue</button>
+  </div>
+
+  <div id="task-list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
